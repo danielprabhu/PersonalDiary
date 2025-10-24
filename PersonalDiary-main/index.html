@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Personal Diary</h2>
+            <button id="new-note-btn">➕ New Note</button>
+            <ul id="notes-list">
+                </ul>
+        </div>
+
+        <div class="main-content">
+            <input type="text" id="note-title" placeholder="Untitled Note">
+            <textarea id="note-body" placeholder="Write your diary entry here..."></textarea>
+            <div class="footer">
+                <button id="save-note-btn">💾 Save</button>
+                <button id="delete-note-btn" class="delete-btn">🗑️ Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
